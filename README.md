@@ -73,3 +73,7 @@ Every release includes `SHA256SUMS.txt`:
 
 - **macOS:** Click **Fix Connection** in the menu bar popover.
 - **Linux / Windows:** Run `./q-audio --doctor` (or `.\q-audio.exe --doctor`) to check audio output, ports (`7878`/`7879`), firewall, Wi-Fi, Tailscale, `adb`, and IPC status.
+
+## License
+
+All rights reserved. Proprietary — prebuilt binaries are provided for personal use only; the source code is private and not open source.
